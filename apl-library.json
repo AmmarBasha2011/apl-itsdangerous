@@ -1,0 +1,20 @@
+{
+  "name": "itsdangerous",
+  "package": "itsdangerous",
+  "version": "1.0.0",
+  "title": "مكتبة itsdangerous — التوقيع الآمن للبيانات للغة APL",
+  "description": "التوقيع الآمن للبيانات. كلمات عربية للغة APL تلف حزمة itsdangerous.",
+  "entry": "itsdangerous_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "itsdangerous"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "itsdangerous"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-itsdangerous"
+}
